@@ -1,0 +1,26 @@
+{
+    "name": "jorge/mcp-calculator",
+    "description": "Calculator MCP Server",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Jorge\\McpCalculator\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jorge Romeo"
+        }
+    ],
+    "require": {
+        "mcp/sdk": "dev-main",
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
